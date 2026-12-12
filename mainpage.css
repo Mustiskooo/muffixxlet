@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    color-scheme: light;
+    font-family: 'DM Sans', sans-serif;
+    color: #17243b;
+    background: #f7f9fc;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    --blue: #4255ff;
+    --ink: #17243b;
+    --muted: #64728a;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(ellipse at 82% 18%, rgb(223 231 255 / 62%), transparent 29rem),
+        #f7f9fc;
+}
+
+.site-header,
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: min(1120px, calc(100% - 64px));
+    margin: 0 auto;
+}
+
+.site-header {
+    height: 82px;
+    border-bottom: 1px solid #e8ecf3;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--ink);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.brand-icon {
+    display: grid;
+    width: 36px;
+    height: 36px;
+    place-items: center;
+    border-radius: 12px;
+    background: #e8ecff;
+    color: var(--blue);
+    font-size: 23px;
+}
+
+.header-note,
+.play-hint {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 40px;
+    width: min(1020px, calc(100% - 64px));
+    min-height: 510px;
+    margin: 0 auto;
+    padding: 48px 0 42px;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.eyebrow {
+    margin: 0 0 18px;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Space Grotesk', sans-serif;
+}
+
+h1 {
+    margin-bottom: 18px;
+    font-size: clamp(42px, 5vw, 61px);
+    letter-spacing: -0.06em;
+    line-height: 1.05;
+}
+
+h1 span {
+    color: var(--blue);
+}
+
+.intro {
+    max-width: 430px;
+    margin: 0 auto 28px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.play-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    min-width: 220px;
+    min-height: 62px;
+    padding: 0 28px;
+    border-radius: 16px;
+    background: var(--blue);
+    box-shadow: 0 12px 24px rgb(66 85 255 / 24%);
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: transform 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.play-button:hover {
+    transform: translateY(-2px);
+    background: #3447ec;
+    box-shadow: 0 16px 30px rgb(66 85 255 / 30%);
+}
+
+.play-button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #17243b;
+    outline-offset: 4px;
+}
+
+.play-icon {
+    display: grid;
+    width: 30px;
+    height: 30px;
+    place-items: center;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 20%);
+}
+
+.play-hint {
+    margin: 13px 0 0;
+    font-size: 12px;
+}
+
+.chemistry-art {
+    position: relative;
+    display: grid;
+    width: min(380px, 100%);
+    aspect-ratio: 1;
+    place-items: center;
+    justify-self: center;
+    border: 1px solid rgb(219 226 241 / 75%);
+    border-radius: 50%;
+    background: radial-gradient(circle, #fff 0 38%, rgb(238 242 255 / 90%) 39% 61%, rgb(232 237 255 / 40%) 62% 100%);
+}
+
+.orbit {
+    position: absolute;
+    width: 72%;
+    height: 35%;
+    border: 1px solid #cbd4f0;
+    border-radius: 50%;
+}
+
+.orbit-one {
+    transform: rotate(45deg);
+}
+
+.orbit-two {
+    transform: rotate(-45deg);
+}
+
+.molecule,
+.element {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    border: 1px solid #e1e6f4;
+    background: #fff;
+    box-shadow: 0 10px 24px rgb(39 52 87 / 10%);
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+}
+
+.molecule {
+    z-index: 1;
+    width: 142px;
+    height: 142px;
+    border-radius: 36px;
+    color: var(--blue);
+    font-size: 42px;
+    transform: rotate(-7deg);
+}
+
+.molecule span {
+    color: #8d68e8;
+}
+
+.element {
+    width: 58px;
+    height: 58px;
+    border-radius: 19px;
+    font-size: 23px;
+}
+
+.element-h {
+    top: 13%;
+    left: 22%;
+    color: #f08a58;
+}
+
+.element-o {
+    right: 12%;
+    bottom: 30%;
+    color: #e66c85;
+}
+
+.element-c {
+    bottom: 13%;
+    left: 29%;
+    color: #35a991;
+}
+
+.spark {
+    position: absolute;
+    color: #f5b941;
+}
+
+.spark-one {
+    top: 25%;
+    right: 22%;
+    font-size: 25px;
+}
+
+.spark-two {
+    bottom: 25%;
+    left: 14%;
+    font-size: 31px;
+}
+
+.art-caption {
+    position: absolute;
+    bottom: -19px;
+    padding: 10px 17px;
+    border: 1px solid #e6eaf2;
+    border-radius: 999px;
+    background: #fff;
+    color: #64728a;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+}
+
+.how-to-play {
+    width: min(1020px, calc(100% - 64px));
+    margin: 0 auto 40px;
+    padding: 33px 36px 36px;
+    border: 1px solid #e8ecf3;
+    border-radius: 24px;
+    background: rgb(255 255 255 / 78%);
+}
+
+.section-heading {
+    margin-bottom: 27px;
+    text-align: center;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 8px;
+}
+
+h2 {
+    margin-bottom: 0;
+    font-size: 28px;
+    letter-spacing: -0.04em;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.step {
+    display: flex;
+    gap: 13px;
+    padding: 18px;
+    border-radius: 16px;
+    background: #f7f8fc;
+}
+
+.step-number {
+    flex: 0 0 auto;
+    color: var(--blue);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.step h3 {
+    margin: 0 0 7px;
+    font-size: 15px;
+}
+
+.step p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.65;
+}
+
+footer {
+    min-height: 66px;
+    border-top: 1px solid #e8ecf3;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer a {
+    color: var(--blue);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+@media (max-width: 760px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 38px;
+        padding: 62px 0 54px;
+    }
+
+    .chemistry-art {
+        width: min(310px, 85%);
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 520px) {
+    .site-header,
+    footer {
+        width: calc(100% - 36px);
+    }
+
+    .site-header {
+        height: 68px;
+    }
+
+    .brand {
+        font-size: 15px;
+    }
+
+    .header-note {
+        max-width: 104px;
+        font-size: 11px;
+        text-align: right;
+    }
+
+    .hero,
+    .how-to-play {
+        width: calc(100% - 36px);
+    }
+
+    .hero {
+        padding-top: 52px;
+    }
+
+    .intro {
+        font-size: 14px;
+    }
+
+    .how-to-play {
+        padding: 26px 16px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    footer {
+        gap: 12px;
+        padding: 15px 0;
+        font-size: 11px;
+    }
+
+    footer span:first-child {
+        max-width: 55%;
+    }
+
+    footer span:last-child {
+        text-align: right;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
