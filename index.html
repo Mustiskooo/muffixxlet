@@ -3,63 +3,82 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css.css">
-    <script src="cards.js"></script>
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="js.js"></script>
-    <script>
-    function hazirlik() {
-        document.getElementById("timer").innerHTML = gamename;
-        document.title = gamename;
-        document.getElementById('acikla').innerText = aciklama;
-
-    }
-        document.addEventListener("contextmenu", e => e.preventDefault());
-
-        document.addEventListener("mousedown", function (e) {
-            if (e.button === 2 || e.button === 1) {
-                e.preventDefault();
-            }
-        });
-    </script>
+    <meta name="description" content="Kimyasal Element ve Bileşikler Oyunu ile elementleri ve bileşikleri formülleriyle eşleştir.">
+    <title>Kimyasal Element ve Bileşikler Oyunu</title>
+    <link rel="stylesheet" href="mainpage.css">
 </head>
-<body onload="hazirlik();">
-    <div id="ust">
-        <button id="resetnow" onclick="toggleOptionsMenu();">Seçenekler</button>
-        <div id="timer" style="top: 10px"></div>
-    </div>
-    <div id="oyun" style="display: none;">
-        <div id="game-board-container">
-            <div id="game-board"></div>
-        </div>
-    </div>
-    <div id="acilis">
-        <div id="ac">
-            <h2 id="tz">Oynamaya hazır mısın?</h2>
-            <h3 id="tzx"></h3>
-            <p id="acikla" style="font-size: 1rem;font-weight: 400;line-height: 1.5;"></p>
-            <center>
-                <br>
-                <button id="st" onclick="startGame();">Oyunu Başlat</button>
-            </center>
-        </div>
-    </div>
-    <div id="options-menu" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: white; padding: 20px; z-index: 1000; box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); transform: translateY(-100%); transition: transform 0.5s ease;">
-        <center>
-        <h3>Seçenekler</h3>
-        <button onclick="toggleOptionsMenu();">Kapat</button>
-        <br>
-        <button onclick="startGame();toggleOptionsMenu();">Yeniden Başlat</button>
-        <br>
-        <button onclick="toggleFullScreen();">Tam Ekran</button>
-        <br>
-<div style="margin-top: 15px;">
-    <label>🔊 Ses Seviyesi</label><br>
-    <input type="range" id="volumeSlider" min="0" max="100" value="100">
-</div>  
-  </center>
-    </div>
-    
-</body>
+<body>
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Ana sayfa">
+            <span class="brand-icon" aria-hidden="true">⚗</span>
+            <span>Kimya Eşleştirme</span>
+        </a>
+        <span class="header-note">Bilgini dene, hızını keşfet</span>
+    </header>
 
+    <main>
+        <section class="hero" aria-labelledby="page-title">
+            <div class="hero-content">
+                <p class="eyebrow"><span aria-hidden="true">✦</span> Öğrenmenin eğlenceli hali</p>
+                <h1 id="page-title">Kimya bilgini<br><span>eşleştirerek</span> keşfet.</h1>
+                <p class="intro">
+                    Element adlarını sembolleriyle, bileşikleri formülleriyle eşleştir.
+                    Her turda yeni kartlar, her oyunda yeni bir rekor şansı!
+                </p>
+                <a class="play-button" href="game.html">
+                    <span>Oyna</span>
+                    <span class="play-icon" aria-hidden="true">→</span>
+                </a>
+                <p class="play-hint">Hazırsan başlayalım · Ücretsiz ve hemen oyna</p>
+            </div>
+
+            <div class="chemistry-art" aria-hidden="true">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="molecule molecule-main">Na<span>Cl</span></div>
+                <div class="element element-h">H</div>
+                <div class="element element-o">O</div>
+                <div class="element element-c">C</div>
+                <div class="spark spark-one">✦</div>
+                <div class="spark spark-two">✧</div>
+                <div class="art-caption">Merak et. Eşleştir. Öğren.</div>
+            </div>
+        </section>
+
+        <section class="how-to-play" aria-labelledby="how-title">
+            <div class="section-heading">
+                <p class="eyebrow">Nasıl oynanır?</p>
+                <h2 id="how-title">Üç adımda oyuna başla</h2>
+            </div>
+            <div class="steps">
+                <article class="step">
+                    <span class="step-number">01</span>
+                    <div>
+                        <h3>İki kart seç</h3>
+                        <p>Her turda karşına çıkan kartları incele ve eşleştiğini düşündüğün ikiliye tıkla.</p>
+                    </div>
+                </article>
+                <article class="step">
+                    <span class="step-number">02</span>
+                    <div>
+                        <h3>Adı ve formülü bul</h3>
+                        <p>Elementleri sembolleriyle, bileşikleri doğru kimyasal formülleriyle eşleştir.</p>
+                    </div>
+                </article>
+                <article class="step">
+                    <span class="step-number">03</span>
+                    <div>
+                        <h3>Süreye karşı yarış</h3>
+                        <p>Tüm eşleşmeleri mümkün olan en kısa sürede tamamla. Yanlış eşleşmeler süreye eklenir!</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <span>Kimya öğrenmek hiç bu kadar hareketli olmamıştı.</span>
+        <span>Hazırsan ortadaki Oyna butonuna tıkla.</span>
+    </footer>
+</body>
 </html>
